@@ -24,6 +24,10 @@ A few Python scripts designed to aid in the plotting of MS2 and associated HPLC 
 
 ***FLASC:*** <ins>F</ins>u<ins>l</ins>l m<ins>as</ins>s spe<ins>c</ins>trometry plots for MS2. Feed a folder with your CSVs into the script, and it'll plot up all your data into annotated spectra.
 
+### Utility scripts
+
+***render_mpl_table:*** Creates the tables of intensities that are overlaid on MS1 plots in MIP.
+
 ### Specialised scripts
 
 ***SINCH:*** <ins>S</ins>tudying <ins>in</ins>jection volumes by <ins>ch</ins>romatogram comparison. Designed for plotting chromatograms on the same set of axes where the independent factor is the injection volume (i.e. runtime is the same across all samples). By default, reads the first 5 CSV files in a user-specified folder and assigns them to 1, 2, 5, 10 and 20 μL (can be changed in the script).
